@@ -1,0 +1,9 @@
+.gradle/
+build/
+run/
+run-data/
+.camera_bridge_cache/
+camera_bridge/.venv/
+camera_bridge/models/*.task
+__pycache__/
+*.pyc
